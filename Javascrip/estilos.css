@@ -1,0 +1,21 @@
+img{
+    height: 400px;
+    width: 400px;
+}
+
+#resultado{
+    color: red;
+    font-size: 24px;
+}
+
+#btnsumar,#btnrestar,#btndividir,#btnmultiplicar{
+
+    height: 200px;
+    width: 200px;
+    font-size: 20px;
+    color: rgb(3, 47, 47);
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 20px;
+
+}
